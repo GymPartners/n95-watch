@@ -1,0 +1,16 @@
+# pretend home with many services
+[Media server] 192.168.1.10
+Jellyfin, 8096
+Sonarr, 8989
+Radarr, 7878
+Tunarr, 8100
+Requests, 5055
+[Pi] 192.168.1.11
+Pi-hole, 80
+SSH, 22
+[Home Assistant] 192.168.1.12, 8123
+[Router] 192.168.1.1, 80
+[Office server] 192.168.1.13
+Photos, 2283
+Portainer, 9443
+Website, 80

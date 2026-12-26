@@ -1,0 +1,53 @@
+name: Phone compatibility report
+description: Report how N95 Watch ran on your Nokia or S60 phone.
+title: "[Phone report]: "
+labels: ["phone-report"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        N95 Watch has only been tested on one Nokia N95 (RM-159, firmware V11.0.026).
+        Use this form to share what worked and what did not on another phone.
+
+  - type: input
+    id: model
+    attributes:
+      label: Phone model
+      description: Include the RM or model code if you know it.
+      placeholder: "Example: Nokia N95 (RM-159)"
+    validations:
+      required: true
+
+  - type: input
+    id: firmware
+    attributes:
+      label: Firmware version
+      placeholder: "Example: V11.0.026"
+    validations:
+      required: true
+
+  - type: textarea
+    id: worked
+    attributes:
+      label: What worked
+      description: Tell us what ran properly (installing, Wi-Fi, checking services, screen layout, sending texts, STATUS replies, background running).
+      placeholder: "Installed cleanly, checks ran over Wi-Fi, SMS alerts sent."
+    validations:
+      required: true
+
+  - type: textarea
+    id: failed
+    attributes:
+      label: What did not work
+      description: Describe any errors, crashes, missing graphics, key problems, or layout issues.
+      placeholder: "None, or describe what failed and any lines from c:\\data\\n95watch_log.txt."
+    validations:
+      required: true
+
+  - type: textarea
+    id: notes
+    attributes:
+      label: Extra notes (optional)
+      description: Screen size, PyS60 version, battery life, or anything else useful.
+    validations:
+      required: false
