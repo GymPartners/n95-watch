@@ -123,7 +123,7 @@ See the [build and test guide](docs/building.md) for instructions.
 
 ## Credits and licence
 
-- Made by **That Ringtone Guy**, with help from AI: Claude wrote the app, and Gemini drew the first screen design.
+- Made by **That Ringtone Guy**. Claude assisted with the code, and Gemini assisted with the initial design mock-ups.
 - Licensed under **GPL-3.0-or-later**. See [LICENSE](LICENSE).
 - Packed with [Ensymble](https://github.com/essaic/ensymble) by Jussi Ylanen (GPL-2.0-or-later). Its small starter program is included inside `n95watch.sisx`.
 - Requires Python for S60 1.4.5, which is Nokia software under the Apache License 2.0.
